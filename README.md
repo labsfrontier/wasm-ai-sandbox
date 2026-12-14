@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/emblem.jpg" alt="WASM-AI-SANDBOX — by LIMITLESS (Barbu Mario-Mihael)" width="100%" />
+</p>
+
 # `wasm-ai-sandbox`
 
 **Author:** LIMITLESS (Barbu Mario-Mihael)
